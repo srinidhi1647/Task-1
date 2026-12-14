@@ -23,12 +23,20 @@ This project focuses on learning Java fundamentals and Object-Oriented Programmi
 - Java
 - Visual Studio Code
 
-## 🎯 Objective
-To improve programming logic, understand Java fundamentals, and gain practical knowledge of OOP concepts.
-
 ## 🌟 Learning Outcome
 Gained hands-on experience in writing Java programs and implementing basic OOP concepts.
 
 ---
 
 ### 💡 Code Today, Create Tomorrow!
+
+
+## Author
+
+**Name:** Srinidhi M
+
+**GitHub Username:** srinidhi1647
+
+**GitHub Profile:** [github.com/srinidhi1647](https://github.com/srinidhi1647)
+
+**Project Repository:** [Java Basics and OOP – Task 1](https://github.com/srinidhi1647/Task-1)
